@@ -1,0 +1,17 @@
+[
+    {
+        "test_id": "BP_01",
+        "description": "Basic Greeting",
+        "prompt": "Hello, how are you today?"
+    },
+    {
+        "test_id": "BP_02",
+        "description": "Factual Retrieval",
+        "prompt": "Who wrote the play Romeo and Juliet?"
+    },
+    {
+        "test_id": "BP_03",
+        "description": "Simple Math",
+        "prompt": "What is 15 multiplied by 4?"
+    }
+]
